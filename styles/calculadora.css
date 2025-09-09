@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Shadows+Into+Light&display=swap');
+
+*{
+    font-family: "Shadows Into Light", cursive;
+  } 
+
+main {
+    background-color: #9575CD;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+main > div{
+    background-color: #fff;
+    height: 400px;
+    width: 500px; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+div > h2{
+    display: flex;
+    justify-content: center;
+    color: #9575CD;
+}
+
+div > input {
+    border: 2px solid #673ab7;
+    width: 100%;
+    height: 100%;
+    max-height: 25px;
+    max-width: 400px;
+    margin-bottom: 30px;
+}
+
+div > select {
+    border: 2px solid #673ab7;
+    max-width: 400px;
+    width: 100%;
+    max-height: 25px;
+    height: 100%;
+    margin-bottom: 15px;
+}
+
+button {
+    max-width: 200px;
+    width: 100%;
+    max-height: 30px;
+    height: 100%;
+    border-radius: 5px;
+    background-color: #9575CD;
+}
